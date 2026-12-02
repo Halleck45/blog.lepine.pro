@@ -8,6 +8,7 @@ date: 2026-12-02
 status: publish
 published: true
 language: fr
+en_permalink: /en/your-first-neural-network/
 categories: [tech, IA]
 tags: [ia, réseaux de neurones, python, tutoriel, machine learning, deep learning]
 no_toc: false
