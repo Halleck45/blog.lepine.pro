@@ -6,3 +6,5 @@ build
 tmp
 .jekyll-cache
 .jekyll-metadata
+node_modules
+package-lock.json

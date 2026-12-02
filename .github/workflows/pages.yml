@@ -27,6 +27,9 @@ jobs:
       - name: Install dependencies
         run: gem install jekyll -v '~> 4.0' && gem install pygments.rb -v '~> 1.2.1'
 
+      - name: Compile Tailwind classes
+        run: npm install --no-save tailwindcss@4.3.3 && node scripts/build-tailwind.mjs
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

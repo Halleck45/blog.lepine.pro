@@ -65,7 +65,9 @@
 
 <link rel="shortcut icon" href="/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="{{ site.theme.name }}" href="{{site.url}}/atom.xml" />
-<script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="/assets/css/tailwind.css?{{site.time | date: '%s'}}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
 {% capture social_image %}{{ site.url }}/images/cover-auto/cover-{{ page.title | slugify: "latin" }}.webp{% endcapture %}
 {% if page and page.social_image and page.social_image != "" %}

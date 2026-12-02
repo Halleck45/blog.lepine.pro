@@ -1,4 +1,4 @@
-.PHONY: build covers covers-dry
+.PHONY: build covers covers-dry tailwind
 build: optimize tldr jekyll
 
 jekyll:
@@ -11,6 +11,10 @@ optimize:
 	optipng images/cover-auto/* ||true
 	cd images/cover-auto && mogrify -format webp *.png
 	jpegoptim images/*  ||true
+# Recompile assets/css/tailwind.css after adding Tailwind classes to a page
+tailwind:
+	npm install --no-save tailwindcss@4.3.3 && node scripts/build-tailwind.mjs
+
 covers:
 	./scripts/generate-missing-covers.sh
 
